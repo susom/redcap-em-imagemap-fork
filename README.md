@@ -1597,6 +1597,22 @@ This is a body rendering developed at Stanford for a specific project -- no attr
 Image provided by Yunfeng Dai.
 ![LADDER](./img/ladder_image.png)
 
+**`VALIDATED_SCALE`**
+
+<details>
+<summary>Keys and Values for VALIDATED_SCALE</summary>
+<p>
+
+```
+A1-A22, Anterior (front) body regions
+P1-P20, Posterior (back) body regions
+```
+</p>
+</details>
+
+A body map with anterior (A1-A22) and posterior (P1-P20) regions.
+![VALIDATED_SCALE](./img/validated_scale.png)
+
 ## Usage
 To display one of the images above in a survey or data entry form, add a new field of type **Text Box** and include one of the following options in the **Action Tags / Field Annotation (optional)** field:
 
@@ -1623,6 +1639,7 @@ To display one of the images above in a survey or data entry form, add a new fie
 @IMAGEMAP=SZMN_SIDE
 @IMAGEMAP=DERM_PHOTO_BODY
 @IMAGEMAP=LADDER
+@IMAGEMAP=VALIDATED_SCALE
 ```
 
 Each region of an image is associated with a key, for example, the "Ankle (front-left)" of the female body diagram is linked to the key "f34". To find a particular key for a body part, please refer to the HTML files (map files) located in the folder `maps`. After selecting multiple body parts, the field containing the action tag `@IMAGEMAP` will have as a value a string of comma-separated keys, e.g. "f36,f17,f18,f21". Similarly, if using the faces diagram, the field containing the action tag (e.g. `@IMAGEMAP=SMILE_SCALE`) will have the value corresponding to the face clicked.
